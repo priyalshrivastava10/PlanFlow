@@ -1,5 +1,10 @@
 # Changelog
 
+## 30 Nov 2026
+- Added prototype link to README
+- Moved Milestone 2 PDF and Business Model Canvas into docs/
+- Restored folder structure (prompts/, test-data/, docs/, code/)
+
 ## 22 Nov 2026
 - Ran the v1 baseline prompt (5 runs) and saved observations in test-data/
 - Wrote the v2 prompt with difficulty, exam dates, breaks, preferred time and 6 rules (5 runs)
